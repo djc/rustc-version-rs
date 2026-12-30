@@ -20,13 +20,11 @@ If this is of interest, also consider looking at these other crates:
 [rustc-version-rs is available on crates.io](https://crates.io/crates/rustc_version).
 It is recommended to look there for the newest released version, as well as links to the newest builds of the docs.
 
-At the point of the last update of this README, the latest published version could be used like this:
-
 Add the following dependency to your Cargo manifest...
 
 ```toml
 [build-dependencies]
-rustc_version = "0.2"
+rustc_version = "0.4"
 ```
 
 ... and see the [docs](https://docs.rs/rustc_version) for how to use it.
